@@ -5,8 +5,8 @@ import src.receiver.BankAccount;
 
 public class WithdrawCommand implements Command {
 
-    BankAccount account;
-    int amount;
+    private BankAccount account;
+    private int amount;
 
 
     public WithdrawCommand (BankAccount account, int amount){

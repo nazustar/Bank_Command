@@ -5,8 +5,8 @@ import src.receiver.BankAccount;
 
 public class TransferCommand implements Command {
 
-    BankAccount account;
-    BankAccount destination;
+    private BankAccount account;
+    private BankAccount destination;
 
     private int amount;
 

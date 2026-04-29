@@ -15,10 +15,10 @@ public class Client {
         BankSystem bankSystem = new BankSystem();
 
         // Commands.
-        DepositCommand depositCommand = new DepositCommand(bank, 100000);
-        WithdrawCommand withdrawCommand = new WithdrawCommand(bank, 50000);
+        DepositCommand depositCommand = new DepositCommand(bank, 100310);
+        WithdrawCommand withdrawCommand = new WithdrawCommand(bank, 50200);
         CheckBalanceCommand checkBalanceCommand = new CheckBalanceCommand(bank);
-        TransferCommand transferCommand = new TransferCommand(bank, cuentaDestino, 20000);
+        TransferCommand transferCommand = new TransferCommand(bank, cuentaDestino, 20040);
 
         System.out.println("---SISTEMA BANCARIO---");
 

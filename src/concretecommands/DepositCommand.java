@@ -5,7 +5,7 @@ import src.receiver.BankAccount;
 
 public class DepositCommand implements Command {
 
-    BankAccount account;
+    private BankAccount account;
     private int amount;
 
     public DepositCommand (BankAccount account, int amount){

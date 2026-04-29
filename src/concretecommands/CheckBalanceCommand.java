@@ -5,7 +5,7 @@ import src.receiver.BankAccount;
 
 public class CheckBalanceCommand implements Command {
 
-    BankAccount account;
+    private BankAccount account;
 
     public CheckBalanceCommand (BankAccount account){
         this.account = account;
